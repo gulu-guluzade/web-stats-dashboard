@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --background-color: rgb(32, 37, 57);
+  --odd-row-background-color: rgb(50, 58, 81);
+  --even-row-background-color: rgb(44, 49, 68);
+  --column-title-color: rgb(55, 90, 117);
+  --row-title-color: rgb(187, 97, 122);
+  --info-color: rgb(138, 143, 160);
+}
+
+body {
+  background-color: var(--background-color);
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #fff;
+}
+
+.container {
+  width: 1020px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+table {
+  width: 100%;
+  text-align: left;
+  border-spacing: 4px;
+}
+
+.column-title {
+  padding: 30px 20px;
+  color: var(--column-title-color);
+  font-size: 18px;
+}
+
+.row-title {
+  color: var(--row-title-color);
+}
+
+/* Table Data Cell */
+td {
+  padding: 20px;
+  color: var(--info-color);
+}
+
+/* Table Row */
+tr:nth-child(odd) {
+  background-color: var(--odd-row-background-color);
+}
+
+tr:nth-child(even) {
+  background-color: var(--even-row-background-color);
+}
+
+thead > tr {
+  background-color: transparent !important;
+}
